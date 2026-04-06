@@ -1,0 +1,286 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=League+Gothic&family=Playwrite+IE:wght@100..400&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik+Distressed&family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&display=swap');
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.parent{
+    display:grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    min-height: 100vh;
+}
+
+.div1 { grid-area: 1 / 1 / 6 / 2; }
+.div2 { grid-area: 1 / 2 / 2 / 6; }
+.div3 { grid-area: 2 / 2 / 6 / 5; }
+.div4 { grid-area: 2 / 5 / 6 / 6; }
+
+svg{
+    height:30px;
+    width:30px;
+    fill: white;
+}
+
+.div2{
+    display:flex;
+    flex-direction: column;
+}
+
+.top{
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.top-left{
+    display:flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.top-right{
+    display:flex;
+    align-items: center;
+    gap: 8px;
+}
+
+input{
+    height:20px;
+    border-radius: 12px;
+    width:500px;
+}
+
+.bottom{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.title{
+    display:flex;
+    align-items: center;
+}
+
+.parent-two {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 15px;
+    padding: 15px;
+}
+
+.div5 { grid-area: 1 / 1 / 2 / 2; }
+.div6 { grid-area: 2 / 1 / 3 / 2; }
+.div7 { grid-area: 3 / 1 / 4 / 2; }
+.div8 { grid-area: 1 / 2 / 2 / 3; }
+.div9 { grid-area: 2 / 2 / 3 / 3; }
+.div10 { grid-area: 3 / 2 / 4 / 3; }
+
+.parent-three {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(2, 1fr);
+    gap: 15px;
+    padding: 15px;
+}
+
+
+.div1{
+    background-color: #778873;
+    color: white;
+    height: 100vh;
+    padding: 20px;
+}
+
+.div1 p{
+    font-family: "Playwrite IE", cursive;
+}
+
+.div1 .title {
+    gap: 10px;
+    padding-bottom: 20px;
+}
+
+.div1 .title p {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.div1 hr {
+    border: none;
+    border-top: 2px solid white;
+    margin: 10px 0;
+}
+
+.div1 ul{
+    list-style-type: none;
+    margin-top: 20px;
+    margin-left: 10px;
+    font-family: "Delius", cursive;
+    font-weight: 400;
+}
+
+li svg{
+    fill: white;
+}
+
+li{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 20px 0px;
+    cursor: pointer;
+}
+
+li:hover {
+    opacity: 0.7;
+}
+
+
+.div2{
+    background-color: #A1BC98;
+    padding: 20px;
+}
+
+.top-left input{
+    border-color: #D2DCB6;
+    border-radius: 12px;
+    padding: 4px 10px;
+    outline: none;
+    background-color: #D2DCB6;
+    color: #778873;
+}
+
+.top-right p {
+    color: white;
+    font-family: "Playwrite IE", cursive;
+    font-size: 13px;
+}
+
+.top-right img {
+    border-radius: 50%;
+    object-fit: cover;
+    height: 40px;
+    width: 40px;
+}
+
+.div2 hr {
+    border: none;
+    border-top: 2px solid #778873;
+    margin: 12px 0;
+}
+
+.bottom img{
+    border-radius: 50%;
+    object-fit: cover;
+    height: 50px;
+    width: 50px;
+}
+
+.bottom{
+    font-family: "Delius", cursive;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.bottom p {
+    font-size: 13px;
+}
+
+.highlight {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.bottom button{
+    border: none;
+    padding: 6px 14px;
+    background-color: #778873;
+    color: white;
+    border-radius: 12px;
+    cursor: pointer;
+    font-family: "Delius", cursive;
+}
+
+.bottom button:hover {
+    background-color: #5f6e5b;
+}
+
+
+.div3{
+    background-color: #D2DCB6;
+    padding: 20px;
+}
+
+.div3 > p {
+    font-family: "Playwrite IE", cursive;
+    color: #778873;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.div3 hr {
+    border: none;
+    border-top: 2px solid #778873;
+    margin-bottom: 10px;
+}
+
+.div5, .div6, .div7, .div8, .div9, .div10 {
+    background-color: #A1BC98;
+    border-radius: 10px;
+    padding: 15px;
+    color: white;
+    border-left: 5px solid #778873;
+}
+
+.div5 p:first-child,
+.div6 p:first-child,
+.div7 p:first-child,
+.div8 p:first-child,
+.div9 p:first-child,
+.div10 p:first-child {
+    font-family: "Playwrite IE", cursive;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.div5 p:last-child,
+.div6 p:last-child,
+.div7 p:last-child,
+.div8 p:last-child,
+.div9 p:last-child,
+.div10 p:last-child {
+    font-family: "Delius", cursive;
+    font-size: 12px;
+    opacity: 0.9;
+}
+
+
+.div4{
+    background-color: #778873;
+    padding: 20px;
+    color: white;
+}
+
+.div4 hr {
+    border: none;
+    border-top: 2px solid #A1BC98;
+    margin: 10px 0;
+}
+
+.parent-three p {
+    background-color: #A1BC98;
+    border-radius: 10px;
+    padding: 15px;
+    font-family: "Delius", cursive;
+    font-size: 12px;
+    color: white;
+    border-left: 5px solid #D2DCB6;
+}
+
+/* coded by Jesus NK. Kanku */
